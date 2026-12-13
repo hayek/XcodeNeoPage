@@ -1,6 +1,16 @@
 {
   "versions": [
     {
+      "version": "0.55.0",
+      "date": "2026-12-13",
+      "entries": [
+        {
+          "kind": "improved",
+          "text": "Zcode is noticeably faster and lighter across the board: launching, switching projects, and loading app icons happen without stalling the interface; live build, test, and run logs stay smooth with much lower memory use; large git diffs open immediately in a native text view with an option to expand huge files; git status refreshes run far fewer background processes; and terminal tabs use less CPU and disk I/O while idle or streaming output."
+        }
+      ]
+    },
+    {
       "version": "0.54.0",
       "date": "2026-12-01",
       "entries": [
