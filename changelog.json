@@ -1,6 +1,16 @@
 {
   "versions": [
     {
+      "version": "0.57.0",
+      "date": "2026-12-14",
+      "entries": [
+        {
+          "kind": "fixed",
+          "text": "Fixed a crash that could happen in the terminal when Zcode looked for a link in text containing certain combined characters, and the terminal now uses less memory during long runs of colorful output."
+        }
+      ]
+    },
+    {
       "version": "0.56.0",
       "date": "2026-12-14",
       "entries": [
