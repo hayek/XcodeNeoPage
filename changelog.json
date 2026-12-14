@@ -1,6 +1,16 @@
 {
   "versions": [
     {
+      "version": "0.56.0",
+      "date": "2026-12-14",
+      "entries": [
+        {
+          "kind": "fixed",
+          "text": "The Markdown viewer now shows images stored on your Mac, such as the screenshots an agent saves next to its report. Before, they left an empty gap."
+        }
+      ]
+    },
+    {
       "version": "0.55.0",
       "date": "2026-12-13",
       "entries": [
