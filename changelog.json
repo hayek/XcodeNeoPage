@@ -1,6 +1,16 @@
 {
   "versions": [
     {
+      "version": "0.60.0",
+      "date": "2026-12-16",
+      "entries": [
+        {
+          "kind": "improved",
+          "text": "Hovering a project's **New Terminal** row now shows a button for each agent you've set up, so one click opens a session in that agent; the row's icon is a plus again. Session rows in the sidebar and the Sessions tab now show their agent's logo instead of a generic terminal icon."
+        }
+      ]
+    },
+    {
       "version": "0.59.0",
       "date": "2026-12-16",
       "entries": [
