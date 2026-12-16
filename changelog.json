@@ -1,6 +1,20 @@
 {
   "versions": [
     {
+      "version": "0.59.0",
+      "date": "2026-12-16",
+      "entries": [
+        {
+          "kind": "improved",
+          "text": "The New Session menu now shows each agent's logo (Claude Code, Codex, Antigravity, OpenCode, Cursor), and a project's **New Terminal** row shows the logo of what a click will open."
+        },
+        {
+          "kind": "improved",
+          "text": "Cmd+clicking (or hint-picking) a terminal link to an image, PDF or any other file that would open in Preview now shows it in Quick Look, like pressing Space in Finder — Space or Escape closes it. Files another app opens are unchanged."
+        }
+      ]
+    },
+    {
       "version": "0.58.0",
       "date": "2026-12-16",
       "entries": [
