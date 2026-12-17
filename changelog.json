@@ -1,6 +1,16 @@
 {
   "versions": [
     {
+      "version": "0.61.0",
+      "date": "2026-12-17",
+      "entries": [
+        {
+          "kind": "fixed",
+          "text": "With only one agent set up, the **New Terminal** row no longer shows a lone agent button on hover; the buttons appear only when two or more agents are set up."
+        }
+      ]
+    },
+    {
       "version": "0.60.0",
       "date": "2026-12-16",
       "entries": [
