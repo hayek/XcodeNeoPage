@@ -1,6 +1,16 @@
 {
   "versions": [
     {
+      "version": "0.62.0",
+      "date": "2026-12-21",
+      "entries": [
+        {
+          "kind": "improved",
+          "text": "⌘Q now asks you to **hold it or press it twice** to quit, with a hint while you do, and Quit from the menu bar or the Dock quits right away instead of asking for ⌘Q. Choose **Direct**, **Hold** or **Double press** in Settings ▸ General ▸ Quit."
+        }
+      ]
+    },
+    {
       "version": "0.61.0",
       "date": "2026-12-17",
       "entries": [
