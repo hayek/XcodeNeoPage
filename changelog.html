@@ -76,6 +76,41 @@
         <p class="changelog-back"><a href="index.html">&larr; Zcode</a></p>
         <h1>Changelog</h1>
         <p class="changelog-intro">What's new in every version of Zcode. The app shows the changes since your version when an update is ready.</p>
+<section id="v0.64.0">
+<h2><a href="#v0.64.0">0.64.0</a> <time datetime="2026-12-30">December 30, 2026</time></h2>
+<h3 class="kind-new">New</h3>
+<ul>
+<li>Clear a project&#x27;s Timeline with the new trash button next to <strong>Load More</strong> and the <strong>…</strong> menu. It asks first, and anything still running stays.</li>
+</ul>
+<h3 class="kind-improved">Improved</h3>
+<ul>
+<li>The rest of Zcode is now translated into all 19 languages: automations and triggers, sessions, the timeline, source control, packages, archives and distribution, updates, notifications and error messages. Many of these were in English whatever language the app was set to.</li>
+<li>Zcode Help is now in all of Zcode&#x27;s languages. Every answer was checked and rewritten to be shorter, and there are new ones about automations, worktrees, agent permissions and more.</li>
+<li>The <strong>Info</strong> tab opens at once instead of waiting for Xcode, and shows far more: signing, capabilities, privacy prompts, targets, packages, the last build and test, source control, lines of code and disk use.</li>
+<li>The scheme editor opens right away. It used to show &quot;Loading scheme…&quot; for several seconds, or up to a minute for a project with many packages.</li>
+<li>The <strong>New Project</strong> sheet is simpler: type a name and press Return. It shows the bundle identifier and folder as you type, tells you right away when that folder already exists, and remembers the platforms you chose last time.</li>
+<li>Settings is easier to find your way around: everything is grouped into <strong>General</strong>, <strong>Build</strong>, <strong>Terminal</strong>, <strong>Agents</strong> and <strong>Source Control</strong>, each agent has its own options sheet with plain-language names, and the choices about what an agent may do without asking are one <strong>Permissions</strong> menu.</li>
+<li>The scheme editor is fully translated. The names of its actions and tabs, the launch options and its error messages used to be in English in every language.</li>
+<li>Settings is now fully translated into all 19 languages Zcode supports, including the agent options and the choices for when the Mac sleeps.</li>
+<li>The Timeline is faster: long logs open and expand about three times as quickly, and an app or build that prints a lot no longer slows Zcode down as much.</li>
+</ul>
+<h3 class="kind-fixed">Fixed</h3>
+<ul>
+<li>An impossible local API port, such as 99999, no longer crashes Zcode when you type it in Settings or each time it launches.</li>
+<li>Settings now says when another app is using the local API port, instead of showing the API as running.</li>
+<li>Zcode Help no longer describes switches that don&#x27;t exist, and points to the right place in Settings.</li>
+<li>Deleting the text you searched for in Help brings the full list of questions back.</li>
+<li>The <strong>Info</strong> tab follows the selected scheme and destination, and opening it or changing the version during a build no longer stops <strong>Cancel</strong> from working.</li>
+<li>In Arabic, Thai and Vietnamese, the Mini View now floats on top and hides its title bar the way it does in every other language.</li>
+<li>Quitting Zcode now stops running builds and launched apps when <strong>Stop running processes on quit</strong> is on; it could leave them running.</li>
+<li>When a scheme can&#x27;t be opened or saved, the scheme editor says why and keeps your edits, instead of closing as if they had been saved.</li>
+<li>Saving a scheme changes only what you edited. The scheme editor used to drop everything it doesn&#x27;t show, such as test plans, StoreKit configurations, skipped tests, scripts and custom build configurations.</li>
+<li>Editing a scheme that Xcode created automatically keeps its tests. Saving it used to leave the test targets out, so the scheme could no longer be tested.</li>
+<li>Sanitizers, the Main Thread Checker, zombie objects, Guard Malloc, Malloc Stack Logging, the LLDB init file, the custom working directory and the Debug options in the scheme editor are now saved. They used to be forgotten when the editor closed.</li>
+<li>The Options tab of the scheme editor shows the StoreKit configuration, default location, app language and region the scheme sets. It always said &quot;None&quot; and &quot;System Language&quot; before.</li>
+<li>Editing a scheme of a workspace opens the scheme stored in its project, beside the workspace or in a subfolder, and saves it there. The editor used to show an empty scheme, and saving that wrote it into the workspace.</li>
+</ul>
+</section>
 <section id="v0.63.0">
 <h2><a href="#v0.63.0">0.63.0</a> <time datetime="2026-12-29">December 29, 2026</time></h2>
 <h3 class="kind-improved">Improved</h3>

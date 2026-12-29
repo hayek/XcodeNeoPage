@@ -1,6 +1,104 @@
 {
   "versions": [
     {
+      "version": "0.64.0",
+      "date": "2026-12-30",
+      "entries": [
+        {
+          "kind": "new",
+          "text": "Clear a project's Timeline with the new trash button next to **Load More** and the **…** menu. It asks first, and anything still running stays."
+        },
+        {
+          "kind": "improved",
+          "text": "The rest of Zcode is now translated into all 19 languages: automations and triggers, sessions, the timeline, source control, packages, archives and distribution, updates, notifications and error messages. Many of these were in English whatever language the app was set to."
+        },
+        {
+          "kind": "improved",
+          "text": "Zcode Help is now in all of Zcode's languages. Every answer was checked and rewritten to be shorter, and there are new ones about automations, worktrees, agent permissions and more."
+        },
+        {
+          "kind": "improved",
+          "text": "The **Info** tab opens at once instead of waiting for Xcode, and shows far more: signing, capabilities, privacy prompts, targets, packages, the last build and test, source control, lines of code and disk use."
+        },
+        {
+          "kind": "improved",
+          "text": "The scheme editor opens right away. It used to show \"Loading scheme…\" for several seconds, or up to a minute for a project with many packages."
+        },
+        {
+          "kind": "improved",
+          "text": "The **New Project** sheet is simpler: type a name and press Return. It shows the bundle identifier and folder as you type, tells you right away when that folder already exists, and remembers the platforms you chose last time."
+        },
+        {
+          "kind": "improved",
+          "text": "Settings is easier to find your way around: everything is grouped into **General**, **Build**, **Terminal**, **Agents** and **Source Control**, each agent has its own options sheet with plain-language names, and the choices about what an agent may do without asking are one **Permissions** menu."
+        },
+        {
+          "kind": "improved",
+          "text": "The scheme editor is fully translated. The names of its actions and tabs, the launch options and its error messages used to be in English in every language."
+        },
+        {
+          "kind": "improved",
+          "text": "Settings is now fully translated into all 19 languages Zcode supports, including the agent options and the choices for when the Mac sleeps."
+        },
+        {
+          "kind": "improved",
+          "text": "The Timeline is faster: long logs open and expand about three times as quickly, and an app or build that prints a lot no longer slows Zcode down as much."
+        },
+        {
+          "kind": "fixed",
+          "text": "An impossible local API port, such as 99999, no longer crashes Zcode when you type it in Settings or each time it launches."
+        },
+        {
+          "kind": "fixed",
+          "text": "Settings now says when another app is using the local API port, instead of showing the API as running."
+        },
+        {
+          "kind": "fixed",
+          "text": "Zcode Help no longer describes switches that don't exist, and points to the right place in Settings."
+        },
+        {
+          "kind": "fixed",
+          "text": "Deleting the text you searched for in Help brings the full list of questions back."
+        },
+        {
+          "kind": "fixed",
+          "text": "The **Info** tab follows the selected scheme and destination, and opening it or changing the version during a build no longer stops **Cancel** from working."
+        },
+        {
+          "kind": "fixed",
+          "text": "In Arabic, Thai and Vietnamese, the Mini View now floats on top and hides its title bar the way it does in every other language."
+        },
+        {
+          "kind": "fixed",
+          "text": "Quitting Zcode now stops running builds and launched apps when **Stop running processes on quit** is on; it could leave them running."
+        },
+        {
+          "kind": "fixed",
+          "text": "When a scheme can't be opened or saved, the scheme editor says why and keeps your edits, instead of closing as if they had been saved."
+        },
+        {
+          "kind": "fixed",
+          "text": "Saving a scheme changes only what you edited. The scheme editor used to drop everything it doesn't show, such as test plans, StoreKit configurations, skipped tests, scripts and custom build configurations."
+        },
+        {
+          "kind": "fixed",
+          "text": "Editing a scheme that Xcode created automatically keeps its tests. Saving it used to leave the test targets out, so the scheme could no longer be tested."
+        },
+        {
+          "kind": "fixed",
+          "text": "Sanitizers, the Main Thread Checker, zombie objects, Guard Malloc, Malloc Stack Logging, the LLDB init file, the custom working directory and the Debug options in the scheme editor are now saved. They used to be forgotten when the editor closed."
+        },
+        {
+          "kind": "fixed",
+          "text": "The Options tab of the scheme editor shows the StoreKit configuration, default location, app language and region the scheme sets. It always said \"None\" and \"System Language\" before."
+        },
+        {
+          "kind": "fixed",
+          "text": "Editing a scheme of a workspace opens the scheme stored in its project, beside the workspace or in a subfolder, and saves it there. The editor used to show an empty scheme, and saving that wrote it into the workspace."
+        }
+      ]
+    },
+    {
       "version": "0.63.0",
       "date": "2026-12-29",
       "entries": [
