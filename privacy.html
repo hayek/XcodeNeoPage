@@ -119,7 +119,7 @@
 
     <section id="what-we-do-collect">
         <h2>What We Do Collect</h2>
-        <p>Zcode uses <strong>Aptabase</strong>, an analytics service, to collect <strong>anonymous usage events</strong>. These events help us understand how developers use Zcode so we can improve the app.</p>
+        <p>Zcode uses <strong>Firebase Analytics</strong>, a Google service, to collect <strong>anonymous usage events</strong>. These events help us understand how developers use Zcode so we can improve the app.</p>
 
         <h3>Events We Track</h3>
         <ul>
@@ -131,6 +131,8 @@
             <li><strong>Settings changes:</strong> Feature toggles and preferences you enable/disable</li>
             <li><strong>Package manager:</strong> Dependency additions, removals, package resolutions</li>
             <li><strong>Archives:</strong> App archive creation and export attempts</li>
+            <li><strong>Terminal & automations:</strong> Terminal tabs opened and closed, which agent they start, and automations created or run—never commands, prompts, or output</li>
+            <li><strong>Feedback:</strong> Whether the feedback form was opened, sent, or failed—never what you wrote</li>
         </ul>
 
         <h3>What These Events DON'T Include</h3>
@@ -142,6 +144,12 @@
             <li>No IP addresses</li>
             <li>No system details beyond basic platform info</li>
         </ul>
+
+        <h3>Crash Reports</h3>
+        <p>Zcode also uses <strong>Firebase Crashlytics</strong> to collect crash reports when the app unexpectedly quits. A crash report contains a stack trace (which functions were running when the crash happened), the app and OS version, and your anonymous device ID—never your source code, project contents, or file paths. Crash reporting is controlled by the same "Share anonymous usage data" switch described below.</p>
+
+        <h3>Tracking Method</h3>
+        <p>Each Zcode installation gets a random, anonymous <strong>device ID</strong> (UUID), set as Firebase's user identifier. No user account or login is required, and the app uses no cookies. The same device ID persists across sessions so we can measure feature adoption and stability, but it's never linked to you as a person.</p>
     </section>
 
     <section id="local-operations">
@@ -161,25 +169,25 @@
     <section id="analytics-details">
         <h2>Analytics & Tracking Details</h2>
 
-        <h3>About Aptabase</h3>
-        <p>Aptabase is a privacy-focused analytics platform designed for app developers. It complies with GDPR, CCPA, and other privacy regulations. Aptabase does not use cookies, does not create user profiles, and does not share data with third parties.</p>
-        <p><strong>Aptabase Privacy:</strong> <a href="https://aptabase.com/legal/privacy" target="_blank">https://aptabase.com/legal/privacy</a></p>
+        <h3>About Firebase Analytics & Crashlytics</h3>
+        <p>Firebase Analytics and Firebase Crashlytics are Google's app analytics and crash-reporting platforms. Google acts as our data processor: we (Amir Hayek / Zcode) remain the data controller responsible for this policy, and Google processes the anonymous events and crash reports on our behalf under its Data Processing terms. Neither service uses cookies on macOS or creates profiles tied to your personal identity.</p>
+        <p><strong>Google's Firebase privacy details:</strong> <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">https://firebase.google.com/support/privacy</a></p>
 
         <h3>No Third-Party Sharing</h3>
-        <p>We do <strong>not</strong> share analytics data with anyone else. No advertisers, no data brokers, no marketing platforms. Only Aptabase (our analytics processor) sees this data.</p>
+        <p>We do <strong>not</strong> share analytics or crash data with anyone else beyond our processor. No advertisers, no data brokers, no marketing platforms. Only Google (via Firebase) processes this data on our behalf.</p>
 
         <h3>GDPR & CCPA Compliance</h3>
-        <p>Zcode and Aptabase comply with GDPR (EU General Data Protection Regulation) and CCPA (California Consumer Privacy Act). Since analytics are anonymous and not linked to personal identity, your data is already protected.</p>
+        <p>Zcode uses Firebase under Google's data processing terms for GDPR (EU General Data Protection Regulation) and CCPA (California Consumer Privacy Act). Since analytics are anonymous and not linked to personal identity, your data is already protected.</p>
     </section>
 
     <section id="data-retention">
         <h2>Data Retention & Deletion</h2>
 
         <h3>Retention Policy</h3>
-        <p>Aptabase retains analytics data for <strong>1 year</strong> from the event date. After 1 year, data is automatically deleted.</p>
+        <p>Analytics data is retained for <strong>14 months</strong> from the event date (the maximum retention window Firebase Analytics supports). After 14 months, data is automatically deleted.</p>
 
         <h3>Request Data Deletion</h3>
-        <p>If you want your analytics data deleted immediately (before the 1-year deletion), contact:</p>
+        <p>If you want your analytics data deleted immediately (before the 14-month deletion), contact:</p>
         <p><strong>Email:</strong> <a href="mailto:hayek_dev@icloud.com">hayek_dev@icloud.com</a></p>
         <p>Include "Privacy Request - Data Deletion" in the subject line. We'll process deletion requests within 30 days.</p>
     </section>
@@ -206,31 +214,31 @@
 
         <h3>Policy Changes</h3>
         <p>We may update this privacy policy to reflect changes in our practices or applicable law. Updates will be published here with a new "Last Updated" date. Major changes will be announced in Zcode's release notes.</p>
-        <p><strong>Current Version:</strong> March 25, 2026</p>
+        <p><strong>Current Version:</strong> December 29, 2026</p>
     </section>
 
     <section id="opt-out">
-        <h2>How to Opt Out of Analytics</h2>
-        <p>You can completely disable analytics collection in Zcode's Settings:</p>
+        <h2>How to Opt Out of Analytics & Crash Reports</h2>
+        <p>You can turn off analytics and crash reporting in Zcode's Settings:</p>
         <ol>
             <li>Open <strong>Zcode Settings</strong> (Cmd+,)</li>
             <li>Click the <strong>General</strong> tab</li>
-            <li>Find the <strong>"Send Analytics"</strong> toggle near the bottom</li>
-            <li>Toggle OFF to disable analytics</li>
-            <li>Toggle ON to re-enable</li>
+            <li>Under <strong>Privacy</strong>, find <strong>"Share anonymous usage data"</strong></li>
+            <li>Turn it off to stop analytics and crash reports</li>
+            <li>Turn it on to re-enable them</li>
         </ol>
-        <p>When analytics are disabled, <strong>no data is sent to Aptabase</strong>—not even anonymous device IDs or event names. Zcode works exactly the same with analytics off; you'll just miss out on helping us improve the app.</p>
+        <p>When this is off, <strong>no data is sent to Firebase</strong>—not even anonymous device IDs or event names. Zcode works exactly the same with it off; you'll just miss out on helping us improve the app.</p>
     </section>
 
     <div class="summary-section">
         <h2>Summary</h2>
-        <p><strong>The bottom line:</strong> Your projects stay on your machine. We collect minimal, anonymous usage data via Aptabase to improve Zcode. You can opt out anytime via Settings. Your data is deleted after 1 year, and you can request deletion anytime.</p>
+        <p><strong>The bottom line:</strong> Your projects stay on your machine. We collect minimal, anonymous usage data and crash reports via Firebase to improve Zcode. You can opt out anytime via Settings. Your analytics data is deleted after 14 months, and you can request deletion anytime.</p>
     </div>
 
     <footer>
         <div class="footer-dates">
             <p><strong>Effective Date:</strong> March 25, 2026</p>
-            <p><strong>Last Updated:</strong> March 25, 2026</p>
+            <p><strong>Last Updated:</strong> December 29, 2026</p>
         </div>
         <p style="margin-top: 20px; font-size: 13px; color: #666;">&copy; 2026 Zcode by Amir Hayek. All rights reserved.</p>
         <p><a href="https://www.zcodeapp.com">Visit Zcode Website</a></p>

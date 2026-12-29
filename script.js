@@ -97,7 +97,7 @@ const featureContent = {
     },
     miniview: {
         title: 'Use your favorite IDE',
-        description: 'Love VSCode? Cursor? or are you a vim person? The mini view is a floating window that lives above your favorite IDE. Build, run, stop, or test without context switching. Trigger it with Cmd+Alt+B without losing focus of your IDE and stay in the flow.'
+        description: 'Love VSCode? Cursor? or are you a vim person? The mini view is a floating window that lives above your favorite IDE. Build, run, stop, or test without context switching. Set a global shortcut to trigger it without losing focus of your IDE and stay in the flow.'
     }
 };
 
