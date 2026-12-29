@@ -1,6 +1,32 @@
 {
   "versions": [
     {
+      "version": "0.63.0",
+      "date": "2026-12-29",
+      "entries": [
+        {
+          "kind": "improved",
+          "text": "Zcode uses less memory with many terminal tabs open: a tab that has been hidden for 30 seconds gives its graphics memory back, and gets it again when you return to it."
+        },
+        {
+          "kind": "improved",
+          "text": "The console tabs, sidebar disclosure arrows, Timeline cards and inline issue messages are now real buttons that VoiceOver and keyboard navigation can use, and **Reduce Motion** calms the loading shimmer and the skill cards."
+        },
+        {
+          "kind": "improved",
+          "text": "Projects with an old, oversized build history load faster and take less disk space: the leftover log data the Timeline no longer shows is removed the first time the history is read."
+        },
+        {
+          "kind": "fixed",
+          "text": "The side panel no longer covers the whole terminal in a small window, where its resize handle was out of reach, and closing it under the pointer no longer leaves the resize cursor behind."
+        },
+        {
+          "kind": "fixed",
+          "text": "Times in the Timeline (\"5 min ago\") keep up while the panel is open instead of staying at what they said when it was drawn. Point at one to see the exact date and time."
+        }
+      ]
+    },
+    {
       "version": "0.62.0",
       "date": "2026-12-21",
       "entries": [
