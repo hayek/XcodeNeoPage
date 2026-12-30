@@ -1,6 +1,16 @@
 {
   "versions": [
     {
+      "version": "0.65.0",
+      "date": "2026-12-30",
+      "entries": [
+        {
+          "kind": "new",
+          "text": "Keep your prompts and commands one click away: the new toolbar button left of the panel button lists this project's commands and your global ones, and clicking one puts it into the terminal and sends it right away, unless you turn that off. Drag a command to reorder it or to make it global."
+        }
+      ]
+    },
+    {
       "version": "0.64.0",
       "date": "2026-12-30",
       "entries": [
