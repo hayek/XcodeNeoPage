@@ -1,6 +1,20 @@
 {
   "versions": [
     {
+      "version": "0.66.0",
+      "date": "2026-12-31",
+      "entries": [
+        {
+          "kind": "improved",
+          "text": "An automation's **Test** button says beside it whether the automation would fire now, with the command's output or the value it read underneath."
+        },
+        {
+          "kind": "improved",
+          "text": "Automations are easier to read and edit: an automation's page shows its whole command in its own block with a Copy button and says what makes a web page or HTTP check fire, and the edit sheet is wider, with roomier command and task boxes and each note next to the setting it explains."
+        }
+      ]
+    },
+    {
       "version": "0.65.1",
       "date": "2026-12-30",
       "entries": [
