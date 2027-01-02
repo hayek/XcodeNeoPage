@@ -1,6 +1,20 @@
 {
   "versions": [
     {
+      "version": "0.67.0",
+      "date": "2027-01-02",
+      "entries": [
+        {
+          "kind": "new",
+          "text": "**Help ▸ Changelog** opens the list of what changed in every version of Zcode."
+        },
+        {
+          "kind": "fixed",
+          "text": "Pressing ⌘W in a terminal tab no longer stops an agent that is still working without asking first, even when **Ask before closing a tab** is off. In other tabs, ⌘W now follows that setting."
+        }
+      ]
+    },
+    {
       "version": "0.66.0",
       "date": "2026-12-31",
       "entries": [
